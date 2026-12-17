@@ -1,6 +1,8 @@
 # werkzeug
 
-ai is a tool. tools need technique.
+> „Denk an die Werkzeuge in einem Werkzeugkasten.“
+>
+> — ludwig wittgenstein, *philosophische untersuchungen* §11
 
 werkzeug teaches teams to use ai like any good tool: on purpose, with no more than the job
 needs, and with every result checked.
@@ -15,6 +17,7 @@ specification 0.1.0 · editor’s draft · [read about hardened skills](https://
 
 ## repositories
 
+- [hardened-skills](https://github.com/werkzeug-dev/hardened-skills): the specification, test cases, checkers and registry
 - [website](https://github.com/werkzeug-dev/website): the source of [werkzeug.dev](https://werkzeug.dev)
 
 ---
