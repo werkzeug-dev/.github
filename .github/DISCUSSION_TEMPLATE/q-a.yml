@@ -1,0 +1,11 @@
+body:
+  - type: textarea
+    attributes:
+      label: What would you like to know about the organization or its projects?
+      description: Tell us what you want to find or where you want to contribute.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Where did you look?
+      description: Link to the profile section or repository you checked.
