@@ -1,0 +1,13 @@
+body:
+  - type: input
+    attributes:
+      label: Which part of the organization profile needs a change?
+      description: Quote the text or link to the project that is missing or hard to find.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What change do you suggest?
+      description: Give the corrected link or wording and explain why it would help readers.
+    validations:
+      required: true
